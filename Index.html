@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ewada Hotel | Boutique Hotel in Kubwa, Abuja</title>
+<meta name="description" content="Ewada Hotel, 7 Ewada Street, Federal Housing, Kubwa, Abuja. 24-hour front desk, complimentary breakfast and secure parking.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>tailwind.config={theme:{extend:{colors:{navy:'#0f1d33',gold:'#c99a45',ivory:'#fbfaf7'},fontFamily:{display:['Fraunces','Georgia','serif'],sans:['Figtree','system-ui','sans-serif']}}}}</script>
+<style>
+section[id],footer{scroll-margin-top:7rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;background:#c99a45;color:#0f1d33;font-weight:700;padding:.75rem 1.25rem;border-radius:4px}
+.btn:hover{background:#dbb063}
+.field{width:100%;background:#fff;color:#0f1d33;border:1px solid #d8d3c8;border-radius:4px;padding:.7rem;min-width:0}
+:focus-visible{outline:3px solid #c99a45;outline-offset:2px}
+</style>
+</head>
+<body class="bg-ivory text-navy font-sans">
+<p class="bg-gold text-navy text-center text-sm font-semibold p-2">Demo only. This is not the official Ewada Hotel website.</p>
+ 
+<header class="sticky top-0 z-50 bg-navy text-ivory">
+  <div class="max-w-6xl mx-auto px-5 py-3 flex items-center justify-between gap-3">
+    <a href="#top" class="font-display text-lg sm:text-xl tracking-widest">EWADA HOTEL</a>
+    <nav id="nav" class="hidden md:flex gap-7 text-sm"></nav>
+    <a class="btn text-sm !px-3 !py-2" data-wa="Hello Ewada Hotel, I would like to book a room."><i data-lucide="message-circle" class="w-4 h-4"></i>Book on WhatsApp</a>
+  </div>
+  <nav id="navm" class="md:hidden flex justify-around text-sm pb-2"></nav>
+</header>
+ 
+<main id="top">
+<div class="relative bg-navy text-ivory">
+  <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1800&q=80" alt="" class="absolute inset-0 w-full h-full object-cover" onerror="this.remove()">
+  <div class="absolute inset-0 bg-gradient-to-r from-navy/95 via-navy/75 to-navy/30"></div>
+  <div class="relative max-w-6xl mx-auto px-5 pt-20 pb-36 md:pt-32 md:pb-48">
+    <h1 class="font-display text-4xl md:text-6xl leading-tight max-w-3xl">Comfort &amp; Elegance in the Heart of Kubwa, Abuja</h1>
+    <p class="mt-5 text-lg max-w-xl text-ivory/85">24-hour hospitality, complimentary breakfast and secure parking in Federal Housing.</p>
+  </div>
+</div>
+ 
+<div class="relative max-w-6xl mx-auto px-5 -mt-24">
+  <form id="avail" class="bg-white shadow-xl border-t-4 border-gold p-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4 items-end text-sm">
+    <label>Check-in<input id="in" type="date" required class="field mt-1"></label>
+    <label>Check-out<input id="out" type="date" required class="field mt-1"></label>
+    <label>Room type<select id="room" class="field mt-1"></select></label>
+    <button class="btn">Check availability via WhatsApp</button>
+  </form>
+</div>
+ 
+<section id="rooms" class="max-w-6xl mx-auto px-5 py-20">
+  <h2 class="font-display text-3xl md:text-4xl">Rooms and suites</h2>
+  <p class="mt-2 text-slate-600">Ask us for today’s rates and availability.</p>
+  <div id="cards" class="mt-8 grid gap-6 md:grid-cols-2"></div>
+</section>
+ 
+<section id="amenities" class="bg-navy text-ivory">
+  <div class="max-w-6xl mx-auto px-5 py-20">
+    <h2 class="font-display text-3xl md:text-4xl">Amenities and services</h2>
+    <div id="services" class="mt-10 grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-3"></div>
+  </div>
+</section>
+ 
+<section id="events" class="max-w-6xl mx-auto px-5 py-20 grid gap-6 md:grid-cols-2 items-center">
+  <h2 class="font-display text-3xl md:text-4xl">Small gatherings, well looked after</h2>
+  <div>
+    <p class="text-slate-600 mb-5">Plan birthdays, meetings and family celebrations in our event space. Tell us your date and guest count.</p>
+    <a class="btn" data-wa="Hello Ewada Hotel, I would like to ask about your event space. My date and guest count are: ">Ask about events</a>
+  </div>
+</section>
+ 
+<section class="border-y border-gold/40 bg-amber-50/60">
+  <div class="max-w-6xl mx-auto px-5 py-14 grid gap-8 md:grid-cols-3 items-center">
+    <div><h3 class="font-bold">Friendly staff</h3><p class="text-slate-600">A warm welcome at any hour.</p></div>
+    <div><h3 class="font-bold">Great food</h3><p class="text-slate-600">Start the day with breakfast on us.</p></div>
+    <div><h3 class="font-bold">Prime location</h3><p class="text-slate-600">In Federal Housing, Kubwa.</p></div>
+  </div>
+</section>
+</main>
+ 
+<footer id="location" class="bg-navy text-ivory">
+  <div class="max-w-6xl mx-auto px-5 py-16 grid gap-10 md:grid-cols-2">
+    <div class="space-y-4">
+      <h2 class="font-display text-3xl">Visit us</h2>
+      <p>7 Ewada Street, Federal Housing,<br>Kubwa, Abuja, FCT</p>
+      <p><a class="text-gold underline" href="tel:+2348058176268">+234 805 817 6268</a></p>
+      <p>Check-in is available 24 hours a day.</p>
+      <a class="underline" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Ewada+Hotel+7+Ewada+Street+Kubwa+Abuja">Get directions on Google Maps</a>
+    </div>
+    <form id="contact" class="space-y-3">
+      <input id="cname" class="field" placeholder="Your name" aria-label="Your name" required>
+      <input id="cphone" type="tel" class="field" placeholder="Phone number" aria-label="Phone number" required>
+      <textarea id="cmsg" rows="4" class="field" placeholder="How can we help?" aria-label="Message" required></textarea>
+      <button class="btn w-full">Send on WhatsApp</button>
+    </form>
+  </div>
+  <p class="text-center text-sm text-ivory/60 pb-6">© <span id="yr"></span> Ewada Hotel</p>
+</footer>
+ 
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.383.0/dist/umd/lucide.min.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const wa=text=>'https://wa.me/2348058176268?text='+encodeURIComponent(text);
+const send=text=>window.open(wa(text),'_blank','noopener');
+ 
+const links=['Rooms','Amenities','Events','Location'].map(n=>`<a class="hover:text-gold" href="#${n.toLowerCase()}">${n}</a>`).join('');
+$('nav').innerHTML=$('navm').innerHTML=links;
+ 
+const rooms=[
+ ['Classic Room','A restful, well-kept room for short stays.','1631049307264-da0ec9d70304'],
+ ['Deluxe Room','Extra space to settle in and unwind.','1590490360182-c33d57733427'],
+ ['Business Suite','Room to work, then switch off.','1582719478250-c89cae4dc85b'],
+ ['Penthouse Suite','Our most spacious stay, for special occasions.','1611892440504-42a792e24d32']];
+const feats=[['air-vent','AC'],['tv','Smart TV'],['wifi','Free Wi-Fi'],['bath','En-suite bath'],['coffee','Breakfast included']];
+$('cards').innerHTML=rooms.map(([n,d,p])=>`
+<article class="bg-white border border-stone-200 flex flex-col">
+ <div class="h-56 bg-gradient-to-br from-navy to-slate-600"><img loading="lazy" class="w-full h-full object-cover" alt="${n} (sample photo)" src="https://images.unsplash.com/photo-${p}?auto=format&fit=crop&w=900&q=75" onerror="this.remove()"></div>
+ <div class="p-6 flex-1 flex flex-col">
+  <h3 class="font-display text-2xl">${n}</h3><p class="text-slate-600 mt-1">${d}</p>
+  <ul class="flex flex-wrap gap-x-4 gap-y-2 my-5 text-sm">${feats.map(([i,t])=>`<li class="flex items-center gap-1.5"><i data-lucide="${i}" class="w-4 h-4 text-gold"></i>${t}</li>`).join('')}</ul>
+  <a class="btn mt-auto" data-wa="Hello Ewada Hotel, I would like to inquire about booking the ${n}.">Inquire / Book</a>
+ </div>
+</article>`).join('');
+$('room').innerHTML=rooms.map(r=>`<option>${r[0]}</option>`).join('');
+ 
+$('services').innerHTML=[
+ ['concierge-bell','24-hour front desk and concierge','Help with arrivals and requests, day or night.'],
+ ['croissant','Complimentary continental breakfast','Served daily from 7 AM to 11 AM.'],
+ ['car','Free self and valet parking','Secure parking on the premises.'],
+ ['wifi','High-speed Wi-Fi','Stay connected for work and calls home.'],
+ ['shirt','Laundry and dry cleaning','Fresh clothes without leaving the hotel.'],
+ ['party-popper','Event space','A setting for intimate gatherings.']
+].map(([i,t,d])=>`<div class="flex gap-4"><i data-lucide="${i}" class="w-7 h-7 shrink-0 text-gold"></i><div><h3 class="font-bold">${t}</h3><p class="text-ivory/70">${d}</p></div></div>`).join('');
+ 
+document.querySelectorAll('[data-wa]').forEach(a=>{a.href=wa(a.dataset.wa);a.target='_blank';a.rel='noopener'});
+ 
+const iso=d=>new Date(d-d.getTimezoneOffset()*60000).toISOString().slice(0,10);
+const nextDay=s=>{const d=new Date(s+'T12:00');d.setDate(d.getDate()+1);return iso(d)};
+$('in').min=iso(new Date());$('out').min=nextDay($('in').min);
+$('in').onchange=()=>{if(!$('in').value)return;$('out').min=nextDay($('in').value);if($('out').value<$('out').min)$('out').value=''};
+$('avail').onsubmit=e=>{e.preventDefault();send(`Hello Ewada Hotel, is the ${$('room').value} available?\nCheck-in: ${$('in').value}\nCheck-out: ${$('out').value}`)};
+$('contact').onsubmit=e=>{e.preventDefault();send(`Hello Ewada Hotel, my name is ${$('cname').value} (${$('cphone').value}).\n${$('cmsg').value}`)};
+$('yr').textContent=new Date().getFullYear();
+window.lucide&&lucide.createIcons();
+</script>
+</body>
+</html>
+ 
